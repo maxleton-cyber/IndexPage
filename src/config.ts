@@ -6,7 +6,7 @@ import type {
 
 export const siteConfig: SiteConfig = {
     title: "MaxLeton",
-    subTitle: "取悦自己，方为生存之道",
+    subTitle: "记录开发、折腾和游戏",
 
     backgroundImage: {
         enabled: false, // If backgroundImage is not enabled, this will be used as the background color
@@ -25,7 +25,7 @@ export const siteConfig: SiteConfig = {
 export const profileConfig: ProfileConfig = {
     avatar: "/avatar.jpg",
     name: "MaxLeton",
-    description: "取悦自己，方为生存之道",
+    description: "记录开发、折腾和游戏",
     introPage: "https://blog.maxleton.top",
     links: [
         /* -------------------------------- Icon -------------------------------- */
