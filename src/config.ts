@@ -56,6 +56,12 @@ export const profileConfig: ProfileConfig = {
             icon: "fa6-solid:envelope",
             color: "#43a4d1ff"
         },
+        {
+            name: "图床",
+            url: "https://img.maxleton.top",
+            icon: "fa6-solid:image",
+            color: "#1382d9"
+        },
     ]
 }
 
